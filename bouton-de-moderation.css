@@ -1,0 +1,41 @@
+/* ==UserStyle==
+@name           www.jeuxvideo.com/forums/42-51-76872428-1-0-1-0-vous-vous-rappelez-quand-le-forum-est-passe-des-avatars-carre-aux-ava...
+@namespace      github.com/openstyles/stylus
+@version        1.0.0
+@description    A new userstyle
+@author         Me
+==/UserStyle== */
+
+@-moz-document url-prefix("https://www.jeuxvideo.com/forums/") {
+    
+    .avatar__image {
+        border-radius: 0.5rem;
+    }
+    
+    .postMessage {
+        border-radius: 0.5rem;
+        margin-bottom: 16px;
+    }
+
+    .cancelMessage {
+        border-radius: 0.5rem;
+        margin-bottom: 16px;
+    }
+    
+    .avatar--moderator {
+        --shadow-color: none;
+        border-radius: 0.5rem;
+        background-color: #42b228;
+        ;
+    }
+    
+    .avatar--admin {
+        --shadow-color: none;
+        border-radius: 0.5rem;
+        background-color: #f24444;
+        ;
+    }
+
+  /* Script de Knifos */
+  /* Une question ? Une réflexion ? N'hésitez pas à me MP */
+}
